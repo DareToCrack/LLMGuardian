@@ -1,0 +1,6 @@
+{
+  "watch": ["src"],
+  "ext": "js,json",
+  "ignore": ["src/payloads/*.json"],
+  "exec": "node src/server.js"
+}
